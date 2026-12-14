@@ -317,7 +317,7 @@ jobs:
         run: |
           "$GITHUB_WORKSPACE/actionlint" -color
       - name: Analyze the project's GitHub Actions security
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           inputs: ci-${{ matrix.stack }}/.github
           config: ci-${{ matrix.stack }}/.github/zizmor.yml
@@ -427,7 +427,7 @@ jobs:
           done
       - name: Triage failed build
         id: triage
-        uses: anthropics/claude-code-action@61a9c274fa7110a66dfafc1bbbced03833eb25fe # v1.0.269
+        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
         with:
           anthropic_federation_rule_id: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
           anthropic_organization_id: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
